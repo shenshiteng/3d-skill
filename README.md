@@ -19,13 +19,13 @@
 克隆到 WorkBuddy 的用户级 Skill 目录即可：
 
 ```bash
-git clone https://github.com/shenshiteng/3D-Skill.git ~/.workbuddy/skills/building-floor-3d
+git clone https://github.com/shenshiteng/3d-skill.git ~/.workbuddy/skills/building-floor-3d
 ```
 
 Windows：
 
 ```powershell
-git clone https://github.com/shenshiteng/3D-Skill.git "$env:USERPROFILE\.workbuddy\skills\building-floor-3d"
+git clone https://github.com/shenshiteng/3d-skill.git "$env:USERPROFILE\.workbuddy\skills\building-floor-3d"
 ```
 
 新开一个会话后生效——技能目录在会话启动时扫描。
